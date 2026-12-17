@@ -2,8 +2,8 @@
 <img align="center" width="250" src="https://github.com/alipirpiran/alipirpiran/raw/master/scosco.gif">
 
 <samp>
-Computer Engineering Student at Zanjan University<br>
-Backend Developer<br>
+Software Engineer<br>
+focus on Backend<br>
 Interest in linux<br>
  Get connect: <a href="https://t.me/mralpr">Telegram</a> <a href="https://twitter.com/alipirpiran">Twitter</a> <a href="https://www.linkedin.com/in/alipirpiran/">Linkedin</a>  
 </samp>
